@@ -1,5 +1,5 @@
 # LEAD-EA
-This repository is associated with the paper titled **"Learning from Elites: LLM-Driven Automated Design of Evolutionary Algorithms for the Job Shop Scheduling Problem with Sequence-Dependent Setup Times"**.
+This repository is associated with the paper titled **"From Human Design to Automated Engineering: LLM-Driven Automated Design of Evolutionary Algorithms for Job Shop Scheduling Problem with Sequence-dependent Setup Times"**.
 
 The corresponding manuscript is currently under review, and the code will be made publicly available upon acceptance.
 
