@@ -51,7 +51,3 @@ The current repository provides the implementation of the MILP model, CP model, 
 However, the context-aware code correction module used in LEAD-EA is not included in this release.
 This component relies on a dataset of code correction examples constructed through data collection and preprocessing. 
 Due to the substantial effort required to build and maintain this dataset, it is not included in the current release.
-
-## Contact
-For questions or collaborations, please contact:
-Weiyao Cheng: weiyao_cheng@163.com
